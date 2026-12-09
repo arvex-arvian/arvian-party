@@ -13,7 +13,19 @@
 <meta property="og:description" content="Santa is calling… tap to answer 🎅">
 <meta property="og:image" content="https://arvex-arvian.github.io/arvian-party/preview.png">
 <meta property="og:type" content="website">
-<style>html,body{background:#0e3b2c;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
+<style>html,body{background:#0e3b2c;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+@media(max-width:599px){
+ body{display:block;min-height:calc(100lvh + 160px)}
+ .phone{position:sticky;top:0;width:100%;height:100lvh;min-height:0}
+ .phone .bar{display:none}
+ #swipe{position:fixed;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));z-index:50;display:flex;flex-direction:column;align-items:center;gap:2px;color:#fff;font:800 17px Nunito,sans-serif;text-shadow:0 2px 8px rgba(0,0,0,.6);pointer-events:none;transition:opacity .4s}
+ #swipe b{display:block;width:18px;height:18px;border-left:4px solid #f2c14e;border-top:4px solid #f2c14e;transform:rotate(45deg);animation:up 1.2s infinite}
+ #swipe b+b{animation-delay:.15s;margin-top:-8px}
+ @keyframes up{0%{opacity:0;translate:0 10px}50%{opacity:1}100%{opacity:0;translate:0 -10px}}
+ body.swiped #swipe{opacity:0}
+}
+@media(min-width:600px){#swipe{display:none}}
+</style>
 <meta name="claude:search" content="A playful birthday party invitation styled as an incoming video call from Santa Claus on a phone. The guest can decline (Santa keeps calling back) or accept, and a cartoon Santa explains with subtitles and a deep voice that he is busy on 25 December because he is going to Arvian's birthday party. The call ends with the party details card, confetti and a WhatsApp reply button.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -118,6 +130,7 @@ p{margin:0}
 </defs></svg>
 <canvas id="fx"></canvas>
 
+<div id="swipe"><b></b><b></b><span>Swipe up for full screen</span></div>
 <main class="phone" id="phone">
   <div class="bar" aria-hidden="true"><span id="clock">12:25</span><span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:11px"></i></span><span>5G</span><span class="bat"><i></i></span></div>
 
@@ -255,4 +268,5 @@ $("#again").addEventListener("click",()=>{declines=0;$("#dec").classList.remove(
 startRing();
 }
 </script>
+<script>{const f=()=>{if(scrollY>40)document.body.classList.add("swiped")};addEventListener("scroll",f,{passive:true})}</script>
 </body></html>
