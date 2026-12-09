@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arvian's Birthday 🎅</title>
+<meta name="theme-color" content="#0e3b2c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Arvian's Party">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="You're invited to Arvian's Birthday! 🎂">
+<meta property="og:description" content="Santa is calling… tap to answer 🎅">
+<meta property="og:image" content="https://arvex-arvian.github.io/arvian-party/preview.png">
+<meta property="og:type" content="website">
+<style>html,body{background:#0e3b2c;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
+<meta name="claude:search" content="A playful birthday party invitation styled as an incoming video call from Santa Claus on a phone. The guest can decline (Santa keeps calling back) or accept, and a cartoon Santa explains with subtitles and a deep voice that he is busy on 25 December because he is going to Arvian's birthday party. The call ends with the party details card, confetti and a WhatsApp reply button.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e3b2c;--bg2:#06241a;--red:#d7263d;--gold:#f2c14e;--ink:#fff8ec;--mut:#c9e0d2;--paper:#fff8ec;--dark:#17271f;--green:#2fbf61}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%;margin:0}
+body{background:radial-gradient(120% 80% at 50% 0,#17614a,var(--bg) 55%,var(--bg2));background-attachment:fixed;color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;display:flex;justify-content:center}
+h1,h2,.big{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0;font-weight:800;text-wrap:balance}
+p{margin:0}
+.back{position:fixed;top:12px;left:12px;z-index:20;color:var(--ink);text-decoration:none;font-weight:700;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;background:rgba(0,0,0,.35);backdrop-filter:blur(6px)}
+.back:hover,.back:focus-visible{background:rgba(0,0,0,.55);outline:2px solid var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border:0;border-radius:999px;background:var(--red);color:#fff;font:800 18px "Baloo 2",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #8f1424}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #8f1424}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* the phone */
+.phone{position:relative;width:min(100%,430px);min-height:100dvh;overflow:hidden;background:#000}
+@media(min-width:600px){.phone{min-height:0;height:min(900px,96dvh);margin:2dvh 0;border-radius:44px;box-shadow:0 0 0 10px #111,0 0 0 12px #333,0 30px 80px rgba(0,0,0,.6)}}
+.bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:16px 22px 0;font:800 14px Nunito,sans-serif}
+.bar #clock{margin-right:6px}
+.sig{display:flex;gap:2px;align-items:flex-end}.sig i{width:3px;background:#fff;border-radius:1px}
+.bat{width:24px;height:12px;border:2px solid #fff;border-radius:3px;padding:1px;position:relative}.bat::after{content:"";position:absolute;right:-4px;top:2px;width:2px;height:4px;background:#fff}.bat i{display:block;height:100%;width:80%;background:#fff;border-radius:1px}
+.scr{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;text-align:center}
+.scr.on{display:flex}
+/* 1 ringing */
+#ring{background:radial-gradient(90% 60% at 50% 30%,#8c1f2e,#3a0d18 60%,#14060a);padding:96px 20px 40px}
+#ring::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 120px,#fff,transparent),radial-gradient(2.5px 2.5px at 160px 60px,#fff,transparent);background-size:200px 200px;animation:snow 12s linear infinite}
+@keyframes snow{to{background-position:40px 400px}}
+.kind{font-weight:700;color:#f3d6da;display:flex;gap:8px;align-items:center;justify-content:center}
+.av{position:relative;width:150px;height:150px;margin:34px auto 18px;border-radius:50%}
+.av::before,.av::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid rgba(242,193,78,.7);animation:ripple 2s ease-out infinite}
+.av::after{animation-delay:1s}
+@keyframes ripple{to{transform:scale(1.6);opacity:0}}
+.av .face{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,#2f7a59,#0e3b2c);box-shadow:0 0 0 4px var(--gold),0 10px 30px rgba(0,0,0,.5)}
+.av svg{width:100%;height:100%;display:block}
+.buzz .av,.buzz .who{animation:buzz .5s linear 3}
+@keyframes buzz{25%{transform:translateX(-4px) rotate(-2deg)}75%{transform:translateX(4px) rotate(2deg)}}
+.who{font:800 34px/1.1 "Baloo 2",sans-serif}
+.where{color:#f3d6da;font-size:17px}
+.msg{margin:16px auto 0;max-width:300px;min-height:52px;font:800 19px/1.25 "Baloo 2",sans-serif;color:var(--gold)}
+.small{display:flex;gap:40px;justify-content:center;margin-top:auto;padding-bottom:26px}
+.small button{background:none;border:0;color:#f3d6da;font:700 14px Nunito,sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;min-height:44px;min-width:64px}
+.small svg{width:26px;height:26px}
+.acts{display:flex;justify-content:space-around;width:100%;max-width:320px}
+.act{display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;color:#fff;font:700 15px Nunito,sans-serif;cursor:pointer;transition:transform .4s,opacity .4s}
+.act .c{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.act svg{width:34px;height:34px}
+#dec .c{background:#e53935}#acc .c{background:var(--green);animation:hop 1.2s ease-in-out infinite}
+@keyframes hop{0%,60%,100%{transform:none}70%{transform:translateY(-10px) rotate(-8deg)}80%{transform:translateY(0) rotate(8deg)}}
+#dec.naughty{transform:translateY(40px) scale(.4) rotate(30deg);opacity:0;pointer-events:none}
+.declined .who,.declined .av{opacity:.4;filter:grayscale(1)}
+.tap{font-size:14px;color:#f3d6da;opacity:.8;margin-top:10px;min-height:1.5em}
+/* 2 in call */
+#call{background:radial-gradient(90% 70% at 50% 45%,#a5552b,#5a2612 60%,#2a1008)}
+.lights{position:absolute;top:44px;left:-10px;right:-10px;height:30px;background:radial-gradient(circle,#f2c14e 4px,transparent 5px) 0 0/40px 30px,radial-gradient(circle,#d7263d 4px,transparent 5px) 20px 8px/40px 30px;animation:tw 1.2s steps(2) infinite}
+@keyframes tw{50%{filter:hue-rotate(90deg) brightness(1.4)}}
+.shelf{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(#6b3a1d,#3e1f0e);box-shadow:inset 0 6px 0 #8a4d27}
+.santa{position:relative;z-index:1;width:min(92%,380px);margin-top:70px}
+.santa svg{width:100%;height:auto;display:block;overflow:visible}
+.talking .head{animation:bob .6s ease-in-out infinite alternate}
+@keyframes bob{to{transform:rotate(2deg) translateY(2px)}}
+.head{transform-box:fill-box;transform-origin:50% 90%}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{transform:none}95%{transform:scaleY(.1)}}
+.mouth{transform-box:fill-box;transform-origin:center top;transition:transform .08s}
+.top{position:absolute;top:70px;left:16px;z-index:3;text-align:left;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.top b{display:block;font:800 22px/1.1 "Baloo 2",sans-serif}
+.top span{font-weight:700;font-variant-numeric:tabular-nums}
+.top em{font-style:normal;background:var(--red);border-radius:4px;padding:0 6px;font-size:12px;font-weight:800;margin-left:6px}
+.pip{position:absolute;top:70px;right:14px;z-index:3;width:86px;height:118px;border-radius:14px;overflow:hidden;background:#1d2b25;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 8px 18px rgba(0,0,0,.4);font-size:11px;font-weight:700}
+.pip svg{width:100%;height:84px;display:block}
+.subs{position:absolute;left:14px;right:14px;bottom:120px;z-index:3;min-height:86px;display:flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:16px;background:rgba(0,0,0,.62);font:800 20px/1.25 "Baloo 2",sans-serif}
+.subs p{animation:in .35s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.ctrl{position:absolute;bottom:28px;left:0;right:0;z-index:3;display:flex;justify-content:center;gap:34px}
+.ctrl button{width:64px;height:64px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:rgba(255,255,255,.22);color:#fff}
+.ctrl button[aria-pressed=true]{background:#fff;color:#111}
+.ctrl #end{background:#e53935}
+.ctrl svg{width:30px;height:30px}
+/* 3 ended */
+#ended{background:radial-gradient(120% 80% at 50% 0,#17614a,var(--bg) 55%,var(--bg2));padding:96px 16px 40px;gap:14px;overflow-y:auto}
+#ended .av{margin:0 auto;width:110px;height:110px}#ended .av::before,#ended .av::after{display:none}
+#ended .hint{color:var(--mut)}
+.card{background:var(--paper);color:var(--dark);border-radius:22px;padding:26px 22px 22px;width:min(92vw,380px);box-shadow:0 20px 50px rgba(0,0,0,.4);animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+.card .k{font-weight:800;color:var(--red);font-size:17px}
+.card h2{margin:4px 0 2px;color:var(--dark);font-size:30px}
+.card .sub{color:#4f6358}
+.card dl{display:grid;gap:8px;margin:18px 0;text-align:left}
+.card dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed #cfd8d2}
+.card dt{color:#4f6358}.card dd{margin:0;font-weight:800;white-space:nowrap}
+@keyframes pop{from{transform:scale(.6) rotate(-4deg);opacity:0}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+@media(max-width:380px){.who{font-size:28px}.subs{font-size:18px}.av{width:128px;height:128px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="gSkin" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#ffdcc2"/><stop offset="1" stop-color="#eba584"/></radialGradient>
+  <linearGradient id="gCoat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6343f"/><stop offset="1" stop-color="#951326"/></linearGradient>
+  <linearGradient id="gFur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9d2c6"/></linearGradient>
+  <radialGradient id="gBeard" cx=".5" cy=".25" r=".8"><stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#d8d0c3"/></radialGradient>
+  <linearGradient id="gHat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec3b4b"/><stop offset="1" stop-color="#9c1428"/></linearGradient>
+</defs></svg>
+<canvas id="fx"></canvas>
+
+<main class="phone" id="phone">
+  <div class="bar" aria-hidden="true"><span id="clock">12:25</span><span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:11px"></i></span><span>5G</span><span class="bat"><i></i></span></div>
+
+  <section class="scr on" id="ring" aria-label="Incoming video call">
+    <p class="kind"><svg width="20" height="20" viewBox="0 0 24 24" fill="#f3d6da"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg><span id="kind">Incoming video call…</span></p>
+    <div class="av"><div class="face" id="avFace"></div></div>
+    <h1 class="who" id="who">Santa Claus 🎅</h1>
+    <p class="where">North Pole · Sleigh mobile</p>
+    <p class="msg" id="ringMsg" aria-live="polite"></p>
+    <p class="tap" id="tap">🔔 Tap the screen to hear it ring</p>
+    <div class="small">
+      <button id="remind" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M5 3L2 6M19 3l3 3"/></svg>Remind me</button>
+      <button id="text" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Message</button>
+    </div>
+    <div class="acts">
+      <button class="act" id="dec" type="button"><span class="c"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 14c5-5 13-5 18 0l-2.5 2.5-3.5-1.5v-3a12 12 0 0 0-6 0v3L5.5 16.5z"/></svg></span>Decline</button>
+      <button class="act" id="acc" type="button"><span class="c"><svg viewBox="0 0 24 24" fill="#fff"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg></span>Accept</button>
+    </div>
+  </section>
+
+  <section class="scr" id="call" aria-label="Video call with Santa">
+    <div class="lights" aria-hidden="true"></div><div class="shelf" aria-hidden="true"></div>
+    <div class="top"><b>Santa Claus 🎅</b><span id="timer">00:00</span><em>HD</em></div>
+    <div class="pip" aria-hidden="true"><svg viewBox="0 0 86 84"><rect width="86" height="84" fill="#24453a"/><circle cx="43" cy="44" r="16" fill="#f0c19c"/><path d="M14 84c2-18 14-24 29-24s27 6 29 24z" fill="#2f7a4e"/><path d="M25 38c4-22 30-30 46-22-8 2-12 8-14 22z" fill="#d7263d"/><circle cx="72" cy="17" r="5" fill="#fff8ec"/><rect x="23" y="34" width="40" height="7" rx="3.5" fill="#fff8ec"/><circle cx="37" cy="47" r="2" fill="#222"/><circle cx="49" cy="47" r="2" fill="#222"/><path d="M37 53q6 5 12 0" stroke="#222" stroke-width="2" fill="none"/></svg><p style="padding:4px 6px;line-height:1.2">You (elf mode)</p></div>
+    <div class="santa" id="santaBig"></div>
+    <div class="subs" aria-live="polite"><p id="sub">Connecting to the North Pole…</p></div>
+    <div class="ctrl">
+      <button id="mute" type="button" aria-pressed="false" aria-label="Mute Santa's voice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="wave" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button>
+      <button id="end" type="button" aria-label="End call"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 14c5-5 13-5 18 0l-2.5 2.5-3.5-1.5v-3a12 12 0 0 0-6 0v3L5.5 16.5z"/></svg></button>
+    </div>
+  </section>
+
+  <section class="scr" id="ended" aria-label="Call ended">
+    <div class="av"><div class="face" id="avEnd"></div></div>
+    <h1>Call ended</h1>
+    <p class="hint" id="dur">Santa Claus · 0:00</p>
+    <p class="big" style="color:var(--gold)">Santa will be there. Will you? 🎁</p>
+    <div id="slot"></div>
+    <button class="btn" id="again" type="button" style="background:rgba(255,255,255,.12);box-shadow:none">Call Santa back</button>
+  </section>
+</main>
+
+<script>
+{
+const D={name:"Arvian",day:"Fri 25 December",time:"3:00 – 6:00 pm",place:"Our home, Melbourne"};
+const $=s=>document.querySelector(s);
+const COL=["#d7263d","#f2c14e","#fff8ec","#3fb37f","#ff7a3d"];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const rsvp="https://wa.me/?text="+encodeURIComponent("Hi! We'd love to come to Arvian's birthday party on 25 December 🎉");
+const card=()=>`<div class="card"><p class="k">You're invited to</p><h2>${D.name}'s Birthday</h2><p class="sub">A Christmas Day party</p><dl><div><dt>Day</dt><dd>${D.day}</dd></div><div><dt>Time</dt><dd>${D.time}</dd></div><div><dt>Place</dt><dd>${D.place}</dd></div></dl><a class="btn" href="${rsvp}" target="_blank" rel="noopener">Reply on WhatsApp</a></div>`;
+
+/* confetti */
+const fx=$("#fx"),fc=fx.getContext("2d");let parts=[],fxOn=false;
+function burst(n=160){if(RM)return;const d=devicePixelRatio||1,W=innerWidth,H=innerHeight;fx.width=W*d;fx.height=H*d;fc.setTransform(d,0,0,d,0,0);
+  for(let i=0;i<n;i++)parts.push({x:W/2+(Math.random()-.5)*80,y:H*.4,vx:(Math.random()-.5)*14,vy:-Math.random()*13-4,s:6+Math.random()*7,c:COL[i%COL.length],r:Math.random()*6,vr:(Math.random()-.5)*.3});
+  if(!fxOn){fxOn=true;requestAnimationFrame(fxTick);}}
+function fxTick(){fc.clearRect(0,0,innerWidth,innerHeight);for(const p of parts){p.vy+=.32;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;fc.save();fc.translate(p.x,p.y);fc.rotate(p.r);fc.fillStyle=p.c;fc.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);fc.restore();}
+  parts=parts.filter(p=>p.y<innerHeight+30);if(parts.length)requestAnimationFrame(fxTick);else{fxOn=false;fc.clearRect(0,0,innerWidth,innerHeight);}}
+
+/* cartoon Santa (drawn twice: avatar and big call view) */
+const santa=vb=>`<svg viewBox="${vb}" role="img" aria-label="Cartoon Santa"><g class="head">
+<path d="M28 330C36 256 88 230 150 230S264 256 272 330Z" fill="url(#gCoat)"/><path d="M60 300c10-30 30-48 52-56" stroke="#fff" stroke-opacity=".15" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="136" y="236" width="28" height="94" fill="url(#gFur)"/><circle cx="150" cy="290" r="6" fill="#f2c14e"/><circle cx="150" cy="314" r="6" fill="#f2c14e"/>
+<ellipse cx="92" cy="150" rx="11" ry="15" fill="#eba584"/><ellipse cx="208" cy="150" rx="11" ry="15" fill="#eba584"/>
+<ellipse cx="150" cy="142" rx="58" ry="62" fill="url(#gSkin)"/>
+<circle cx="114" cy="164" r="13" fill="#ff7f7f" opacity=".5"/><circle cx="186" cy="164" r="13" fill="#ff7f7f" opacity=".5"/>
+<g class="eyes"><ellipse cx="131" cy="143" rx="6.5" ry="8.5" fill="#2b1a12"/><ellipse cx="169" cy="143" rx="6.5" ry="8.5" fill="#2b1a12"/><circle cx="133.5" cy="139.5" r="2.4" fill="#fff"/><circle cx="171.5" cy="139.5" r="2.4" fill="#fff"/></g>
+<g fill="#fff" fill-opacity=".12" stroke="#c9a227" stroke-width="2.6"><circle cx="131" cy="145" r="14"/><circle cx="169" cy="145" r="14"/></g><path d="M145 143q5-4 10 0" stroke="#c9a227" stroke-width="2.6" fill="none"/>
+<path d="M114 127q14-12 30-3M156 124q16-9 30 3" stroke="url(#gFur)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M86 150C76 206 100 266 150 284C200 266 224 206 214 150C204 178 182 188 150 188S96 178 86 150Z" fill="url(#gBeard)"/>
+<g fill="url(#gBeard)"><circle cx="96" cy="214" r="14"/><circle cx="204" cy="214" r="14"/><circle cx="112" cy="250" r="16"/><circle cx="188" cy="250" r="16"/><circle cx="150" cy="272" r="17"/></g>
+<path d="M118 230q8 10 6 22M180 232q-6 10-4 20M150 254v14" stroke="#cfc6b8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="mouth"><ellipse cx="150" cy="200" rx="15" ry="10" fill="#6b1f22"/><ellipse cx="150" cy="206" rx="9" ry="4" fill="#e0606a"/></g>
+<path d="M150 180C138 164 110 164 100 184C114 178 128 190 150 188Z" fill="url(#gFur)" stroke="#d2c9bb" stroke-width="1.5"/><path d="M150 180C162 164 190 164 200 184C186 178 172 190 150 188Z" fill="url(#gFur)" stroke="#d2c9bb" stroke-width="1.5"/>
+<circle cx="150" cy="168" r="13" fill="#f2857c"/><circle cx="145" cy="163" r="4" fill="#fff" opacity=".6"/>
+<path d="M74 112C78 58 114 28 162 30C206 32 238 66 254 132L238 140C230 106 218 90 204 84C214 96 222 104 226 112Z" fill="url(#gHat)"/><path d="M162 30c30 4 52 26 64 54" stroke="#fff" stroke-opacity=".18" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="66" y="100" width="168" height="32" rx="16" fill="url(#gFur)"/><g fill="#d9d2c6"><circle cx="90" cy="118" r="4"/><circle cx="130" cy="112" r="3"/><circle cx="176" cy="120" r="4"/><circle cx="212" cy="112" r="3"/></g>
+<circle cx="248" cy="144" r="17" fill="url(#gFur)"/><circle cx="243" cy="138" r="5" fill="#fff"/></g></svg>`;
+$("#avFace").innerHTML=santa("50 40 200 200");$("#avEnd").innerHTML=santa("50 40 200 200");$("#santaBig").innerHTML=santa("20 20 260 310");
+
+/* sound */
+let ac=null,ringing=false,ringT=null,unlocked=false;
+function audio(){try{if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();}catch(e){ac=null;}return ac;}
+function tone(f,at,dur,type="sine",vol=.18){const a=audio();if(!a)return;try{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+at;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(g).connect(a.destination);o.start(t);o.stop(t+dur+.05);}catch(e){}}
+function ringOnce(){[784,988,1175,988,784,988,1175,1568].forEach((f,i)=>tone(f,i*.13,.22,"triangle"));try{navigator.vibrate&&navigator.vibrate([300,150,300]);}catch(e){}}
+function buzz(){const p=$("#phone");p.classList.remove("buzz");void p.offsetWidth;p.classList.add("buzz");}
+function startRing(){stopRing();ringing=true;buzz();if(unlocked)ringOnce();ringT=setInterval(()=>{buzz();if(unlocked)ringOnce();},2600);}
+function stopRing(){ringing=false;clearInterval(ringT);}
+document.addEventListener("pointerdown",e=>{if(unlocked||e.target.closest(".act,.back"))return;unlocked=true;$("#tap").textContent="";if(ringing)ringOnce();});
+
+/* clock */
+const clk=()=>{const d=new Date();$("#clock").textContent=d.getHours()+":"+String(d.getMinutes()).padStart(2,"0");};clk();setInterval(clk,15000);
+
+/* ringing screen */
+const NOPE=["Santa doesn't take no for an answer. 🎅","Ho ho ho… you can't decline the North Pole!","Now the elves are crying. Please pick up!","That's it. The Decline button is going on the naughty list."];
+let declines=0;
+function show(id){document.querySelectorAll(".scr").forEach(s=>s.classList.toggle("on",s.id===id));}
+$("#dec").addEventListener("click",()=>{stopRing();tone(480,0,.25);tone(360,.25,.35);
+  const r=$("#ring");r.classList.add("declined");$("#kind").textContent="Call declined";$("#ringMsg").textContent="";
+  setTimeout(()=>{r.classList.remove("declined");$("#kind").textContent=declines?"Calling again… (attempt "+(declines+2)+")":"Calling again…";
+    $("#ringMsg").textContent=NOPE[Math.min(declines,NOPE.length-1)];
+    if(declines>=NOPE.length-1)$("#dec").classList.add("naughty");declines++;startRing();},1300);});
+$("#remind").addEventListener("click",()=>{$("#ringMsg").textContent="Remind you? Santa never forgets. He has a LIST.";});
+$("#text").addEventListener("click",()=>{$("#ringMsg").textContent="Santa can't read texts. His glasses are in the sleigh.";});
+
+/* the call */
+const LINES=["Ho ho ho! Hello there! Is this thing on? Rudolph, stop licking the camera!",
+  "Listen, I'm VERY busy on the 25th of December.",
+  "The sleigh is packed, the elves are on overtime, the reindeer are doing stretches…",
+  "…because I'm going to Arvian's birthday party! 🎂",
+  "Cake, games and fun from 3 till 6. I've already ironed my best red suit.",
+  "So… are YOU coming? Don't leave Santa standing there on his own. Ho ho ho!"];
+let li=0,secs=0,callT=null,mouthT=null,lineT=null,muted=false,token=0;
+const synth=window.speechSynthesis;
+function voice(){try{const v=synth.getVoices();return v.find(x=>/en-GB/i.test(x.lang)&&/male|ryan|daniel|george|arthur/i.test(x.name))||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang));}catch(e){return null;}}
+function talk(on){const s=$("#santaBig"),m=s.querySelector(".mouth");clearInterval(mouthT);s.classList.toggle("talking",on&&!RM);
+  if(on&&!RM)mouthT=setInterval(()=>{m.style.transform=`scaleY(${(.15+Math.random()*.9).toFixed(2)})`;},110);else m.style.transform="scaleY(.35)";}
+function say(){const my=++token;clearTimeout(lineT);
+  if(li>=LINES.length){talk(false);lineT=setTimeout(endCall,1800);return;}
+  const t=LINES[li],el=$("#sub");el.textContent=t;el.style.animation="none";void el.offsetWidth;el.style.animation="";talk(true);
+  const next=()=>{if(my!==token)return;talk(false);li++;lineT=setTimeout(say,450);};
+  let spoke=false;
+  if(!muted&&synth){try{synth.cancel();const u=new SpeechSynthesisUtterance(t.replace(/[🎂🎅]/g,""));u.pitch=.25;u.rate=.88;const v=voice();if(v)u.voice=v;u.onend=next;u.onerror=next;synth.speak(u);spoke=true;}catch(e){spoke=false;}}
+  lineT=setTimeout(next,spoke?t.length*110+4000:Math.max(2600,t.length*62));}
+$("#acc").addEventListener("click",()=>{stopRing();audio();tone(660,0,.12);tone(990,.12,.2);show("call");
+  li=0;secs=0;$("#timer").textContent="00:00";clearInterval(callT);callT=setInterval(()=>{secs++;$("#timer").textContent=String(secs/60|0).padStart(2,"0")+":"+String(secs%60).padStart(2,"0");},1000);
+  $("#sub").textContent="Connecting to the North Pole…";talk(false);lineT=setTimeout(say,1100);});
+$("#mute").addEventListener("click",e=>{muted=!muted;const b=e.currentTarget;b.setAttribute("aria-pressed",muted);$("#wave").style.display=muted?"none":"";if(muted)try{synth&&synth.cancel();}catch(x){}});
+function endCall(){token++;clearTimeout(lineT);clearInterval(callT);talk(false);try{synth&&synth.cancel();}catch(e){}
+  tone(520,0,.18);tone(390,.2,.3);show("ended");$("#dur").textContent="Santa Claus · "+(secs/60|0)+":"+String(secs%60).padStart(2,"0");
+  $("#slot").innerHTML=card();setTimeout(burst,250);}
+$("#end").addEventListener("click",endCall);
+$("#again").addEventListener("click",()=>{declines=0;$("#dec").classList.remove("naughty");$("#slot").innerHTML="";$("#kind").textContent="Incoming video call…";$("#ringMsg").textContent="Santa is calling back. He forgot to say ho ho ho.";show("ring");startRing();});
+
+startRing();
+}
+</script>
+</body></html>
